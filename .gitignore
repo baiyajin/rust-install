@@ -1,0 +1,20 @@
+# Rust 工具链目录（不应提交）
+.rustup/
+.cargo/
+
+# Windows 临时文件
+Thumbs.db
+Desktop.ini
+*.tmp
+*.log
+
+# 备份文件
+*.bak
+
+# IDE 配置文件（可选，根据你的需要）
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
